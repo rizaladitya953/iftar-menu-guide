@@ -1,0 +1,8 @@
+baseURL="https://iftar-menu-guide.netlify.app/"
+title="Iftar Menu Guide — Menu Sahur & Buka Puasa Ramadan"
+languageCode="id-id"
+[params]
+description="Panduan menu iftar seimbang: kurma, sup, hidangan utama, dan hidangan penutup."
+accent="#7c3aed"
+[markup.goldmark.renderer]
+unsafe=true
